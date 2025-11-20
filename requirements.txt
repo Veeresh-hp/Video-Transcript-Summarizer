@@ -1,0 +1,7 @@
+flask
+youtube-transcript-api
+transformers
+torch
+scikit-learn
+langdetect
+nltk

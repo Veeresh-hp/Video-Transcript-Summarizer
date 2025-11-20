@@ -1,0 +1,32 @@
+Video-Transcript-Summarizer/
+│
+├── app.py                     ← Flask backend (final working file)
+├── utils.py                   ← Transcript + summarization helper functions
+├── templates/
+│      └── index.html
+├── static/
+│      └── style.css (if any)
+└── requirements.txt          ← Python dependencies
+
+--------------------------------------------------------------------------------
+HOW TO RUN THE PROJECT (Final Steps):
+
+1.Open your terminal and navigate to the project directory:
+    git clone https://github.com/Veeresh-hp/Video-Transcript-Summarizer.git
+    cd Video-Transcript-Summarizer
+
+2.Set up a virtual environment and install dependencies:
+    python -m venv .venv
+    .venv\Scripts\activate
+
+3.Install the required packages:
+    pip install -r requirements.txt
+
+4.Run the Flask application:
+    python app.py
+
+5.Open your web browser and go to:
+    http://127.0.0.1:5000  
+
+6.Enter a YouTube video URL to get the transcript summary.
+    Example YouTube URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
